@@ -1,0 +1,50 @@
+[
+  {
+    "id": 1,
+    "name": "Essential Tee — Black",
+    "price": 29.99,
+    "category": "Majice",
+    "description": "Klasična unisex majica od 100% organskog pamuka. Idealna za svaki dan — minimalan dizajn, maksimalan komfor.",
+    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600&q=80"
+  },
+  {
+    "id": 2,
+    "name": "Oversized Hoodie — Stone",
+    "price": 64.99,
+    "category": "Hoodiji",
+    "description": "Udoban oversized hoodie s mekim unutarnjim fleeceom. Savršen za hladne večeri i relax dane.",
+    "image": "https://images.unsplash.com/photo-1556821840-3a63f15732ce?w=600&q=80"
+  },
+  {
+    "id": 3,
+    "name": "Snapback Kapa — Navy",
+    "price": 24.99,
+    "category": "Kape",
+    "description": "Strukturirana snapback kapa s ravnim vizirom. Prilagodljiva veličina, jedan size fits all.",
+    "image": "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?w=600&q=80"
+  },
+  {
+    "id": 4,
+    "name": "Graphic Tee — White",
+    "price": 34.99,
+    "category": "Majice",
+    "description": "Bijela majica s bold grafičkim printom. Limited serija — jednom kad ode, ode zauvijek.",
+    "image": "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?w=600&q=80"
+  },
+  {
+    "id": 5,
+    "name": "Canvas Tote Bag",
+    "price": 19.99,
+    "category": "Dodaci",
+    "description": "Čvrsta platna torba za svakodnevno nošenje. Ekološki materijal, ergonomske ručke, volumen 15L.",
+    "image": "https://images.unsplash.com/photo-1622560480605-d83c853bc5c3?w=600&q=80"
+  },
+  {
+    "id": 6,
+    "name": "Zip-Up Crewneck — Charcoal",
+    "price": 79.99,
+    "category": "Hoodiji",
+    "description": "Premium zip-up majica od recikliranih vlakana. Uski zip do grla, rebrani manžeti i rub.",
+    "image": "https://images.unsplash.com/photo-1578662996442-48f60103fc96?w=600&q=80"
+  }
+]
